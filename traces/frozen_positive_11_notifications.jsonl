@@ -1,0 +1,11 @@
+{"video_id": "HOLDOUT_POS_001", "frame": 509, "time_s": 20.36, "dominant_class": "Fire", "smoothed_risk": 0.8031861011579342, "global_smoke_active": false, "moderate_escalation_active": false}
+{"video_id": "HOLDOUT_POS_002", "frame": 914, "time_s": 36.56, "dominant_class": "Smoke", "smoothed_risk": 0.7207579287773583, "global_smoke_active": false, "moderate_escalation_active": false}
+{"video_id": "HOLDOUT_POS_003", "frame": 567, "time_s": 22.68, "dominant_class": "Fire", "smoothed_risk": 0.6560236001981287, "global_smoke_active": false, "moderate_escalation_active": false}
+{"video_id": "HOLDOUT_POS_004", "frame": 452, "time_s": 18.08, "dominant_class": "Fire", "smoothed_risk": 0.6824149412281193, "global_smoke_active": false, "moderate_escalation_active": false}
+{"video_id": "HOLDOUT_POS_005", "frame": 538, "time_s": 21.52, "dominant_class": "Fire", "smoothed_risk": 0.6513302279621942, "global_smoke_active": false, "moderate_escalation_active": false}
+{"video_id": "HOLDOUT_POS_006", "frame": 530, "time_s": 21.2, "dominant_class": "Fire", "smoothed_risk": 0.8842923378004932, "global_smoke_active": false, "moderate_escalation_active": false}
+{"video_id": "HOLDOUT_POS_007", "frame": 1163, "time_s": 46.52, "dominant_class": "Fire", "smoothed_risk": 0.6532296232063446, "global_smoke_active": false, "moderate_escalation_active": false}
+{"video_id": "HOLDOUT_POS_008", "frame": 463, "time_s": 18.52, "dominant_class": "Fire", "smoothed_risk": 0.694900502172308, "global_smoke_active": false, "moderate_escalation_active": false}
+{"video_id": "HOLDOUT_POS_009", "frame": 179, "time_s": 7.16, "dominant_class": "Fire", "smoothed_risk": 0.7381382632464648, "global_smoke_active": false, "moderate_escalation_active": false}
+{"video_id": "HOLDOUT_POS_010", "frame": 176, "time_s": 7.04, "dominant_class": "Fire", "smoothed_risk": 0.671189966819707, "global_smoke_active": false, "moderate_escalation_active": false}
+{"video_id": "HOLDOUT_POS_011", "frame": 1038, "time_s": 41.52, "dominant_class": "GlobalSmoke", "smoothed_risk": 0.7693711042177194, "global_smoke_active": true, "moderate_escalation_active": false}
