@@ -1,6 +1,6 @@
 # GitHub publication instructions
 
-This is a clean local candidate without copied .git history. No remote repository or release was created.
+This metadata folder was uploaded to the private repository https://github.com/xiaxiamomo3-maker/subway-fire-event-alarm-data on 2026-11-30. All 48 uploaded files matched local Git blob hashes before the upload-status update. A draft Release has been saved; the 21 ZIP assets and SHA256SUMS.txt are uploading. Media upload completion and public availability are not yet verified. No copied .git history or credentials are included.
 
 1. Raw images/videos use the author-confirmed CC BY-NC 4.0 terms in LICENSE-MEDIA.txt; retain the separate CC BY 4.0 metadata terms and third-party notices.
 2. Create/select the intended GitHub repository. Initialise Git in this metadata folder and commit its files using the author's chosen Git identity. No account, token or remote URL is embedded here.
