@@ -1,0 +1,7 @@
+family,variant,videos,positive_events,detected_events,event_recall,recall_30s,recall_60s,delay_median_s,delay_p95_s,negative_videos,negative_hours,state_entries,false_notifications,far_per_hour
+fair_temporal_baseline,F0_frame_shared,59,10,8,0.8,0.3,0.6,39.81,72.8,49,8.641003,192,71,8.216639
+fair_temporal_baseline,F1_consecutive_shared,59,10,6,0.6,0.2,0.5,40.58,65.49,49,8.641003,112,56,6.480729
+fair_temporal_baseline,F2_window_shared,59,10,8,0.8,0.3,0.6,39.81,72.8,49,8.641003,152,69,7.985184
+fair_temporal_baseline,F3_ewma_shared,59,10,6,0.6,0.2,0.5,40.58,65.49,49,8.641003,108,60,6.943638
+fair_temporal_baseline,F4_ewma_vote_shared,59,10,6,0.6,0.2,0.5,40.58,65.49,49,8.641003,94,54,6.249275
+proposed_full,Proposed_C4_full,59,10,8,0.8,0.4,0.8,37.37,56.77000000000001,49,8.641003,94,54,6.249275

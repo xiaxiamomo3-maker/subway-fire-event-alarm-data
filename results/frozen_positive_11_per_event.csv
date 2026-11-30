@@ -1,0 +1,12 @@
+event_id,scenario_source_group,event_type,onset_s,alarm_s,delay_s
+P001,Cross-scenario/G1,fire,17.10,20.84,3.74
+P002,Cross-scenario/G1,smoke,25.26,37.36,12.10
+P003,Cross-scenario/G1,fire,19.26,23.16,3.90
+P004,Cross-scenario/G2,fire,15.10,16.68,1.58
+P005,Cross-scenario/G2,fire,18.26,22.96,4.70
+P006,Cross-scenario/G2,fire,20.29,21.96,1.67
+P007,Cross-scenario/G2,fire,16.27,45.92,29.65
+P008,Cross-scenario/G3,fire_smoke,17.23,36.52,19.29
+P009,Passenger compartment/G4,fire_smoke,6.05,7.92,1.87
+P010,Passenger compartment/G5,fire_smoke,6.14,7.68,1.54
+P011,Passenger compartment/G6,smoke,33.12,42.28,9.16
