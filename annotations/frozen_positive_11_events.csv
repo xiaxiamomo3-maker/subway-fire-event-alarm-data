@@ -1,0 +1,12 @@
+video_id,filename,collection,relative_path,event_id,event_type,start_s,end_s,scene_group,source_group,notes,redistribution
+HOLDOUT_POS_001,positive-video-1.mp4,c4_positive_holdout_videos,c4_positive_holdout_videos/positive-video-1.mp4,POS_EVENT_001,fire,17.1,159.367,cross_scene,senior_fire_exp1,low_clarity,not_redistributed
+HOLDOUT_POS_002,positive-video-2.mp4,c4_positive_holdout_videos,c4_positive_holdout_videos/positive-video-2.mp4,POS_EVENT_002,smoke,25.26,134.733,cross_scene,senior_fire_exp1,low_clarity,not_redistributed
+HOLDOUT_POS_003,positive-video-3.mp4,c4_positive_holdout_videos,c4_positive_holdout_videos/positive-video-3.mp4,POS_EVENT_003,fire,19.26,177.833,cross_scene,senior_fire_exp1,low_clarity,not_redistributed
+HOLDOUT_POS_004,positive-video-4.mp4,c4_positive_holdout_videos,c4_positive_holdout_videos/positive-video-4.mp4,POS_EVENT_004,fire,15.1,150.567,cross_scene,senior_fire_exp2,standard_clarity,not_redistributed
+HOLDOUT_POS_005,positive-video-5.mp4,c4_positive_holdout_videos,c4_positive_holdout_videos/positive-video-5.mp4,POS_EVENT_005,fire,18.26,121.1,cross_scene,senior_fire_exp2,standard_clarity,not_redistributed
+HOLDOUT_POS_006,positive-video-6.mp4,c4_positive_holdout_videos,c4_positive_holdout_videos/positive-video-6.mp4,POS_EVENT_006,fire,20.29,158.233,cross_scene,senior_fire_exp2,standard_clarity,not_redistributed
+HOLDOUT_POS_007,positive-video-7.mp4,c4_positive_holdout_videos,c4_positive_holdout_videos/positive-video-7.mp4,POS_EVENT_007,fire,16.27,151.6,cross_scene,senior_fire_exp2,standard_clarity,not_redistributed
+HOLDOUT_POS_008,positive-video-8.mp4,c4_positive_holdout_videos,c4_positive_holdout_videos/positive-video-8.mp4,POS_EVENT_008,fire_smoke,17.23,87.43,cross_scene,senior_fire_exp3,low_clarity,not_redistributed
+HOLDOUT_POS_009,positive-video-9.mp4,c4_positive_holdout_videos,c4_positive_holdout_videos/positive-video-9.mp4,POS_EVENT_009,fire_smoke,6.05,153.533,cabin_main,senior_fire_exp4,low_clarity,not_redistributed
+HOLDOUT_POS_010,positive-video-10.mp4,c4_positive_holdout_videos,c4_positive_holdout_videos/positive-video-10.mp4,POS_EVENT_010,fire_smoke,6.14,153.533,cabin_main,senior_fire_exp5,low_clarity,not_redistributed
+HOLDOUT_POS_011,positive-video-11.mp4,c4_positive_holdout_videos,c4_positive_holdout_videos/positive-video-11.mp4,POS_EVENT_011,smoke,33.12,153.533,cabin_main,senior_fire_exp6,low_clarity,not_redistributed
