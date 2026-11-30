@@ -1,0 +1,205 @@
+collection,role,filename,relative_path,bytes,width,height,fps,nb_frames,duration_s,used_in_paper,video_id,ownership,redistribution
+视频数据集,video_dataset_59_and_extra,fire+smoke1.mp4,视频数据集/fire+smoke1.mp4,182293644,2160,3840,25/1,2024,80.960,no,,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,fire+smoke10.mp4,视频数据集/fire+smoke10.mp4,227168729,3840,2160,25/1,2355,94.200,no,,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,fire+smoke11.mp4,视频数据集/fire+smoke11.mp4,220176641,3840,2160,25/1,2310,92.416,no,,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,fire+smoke12.mp4,视频数据集/fire+smoke12.mp4,96789698,7680,2160,25/1,2320,92.811,no,,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,fire+smoke13.mp4,视频数据集/fire+smoke13.mp4,95853165,7680,2160,25/1,2152,86.080,yes,M013,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,fire+smoke14.mp4,视频数据集/fire+smoke14.mp4,203081818,3840,2160,25/1,2235,89.400,yes,M014,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,fire+smoke15.mp4,视频数据集/fire+smoke15.mp4,208056823,3840,2160,25/1,2244,89.760,yes,M015,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,fire+smoke16.mp4,视频数据集/fire+smoke16.mp4,204018686,3840,2160,25/1,2195,87.819,yes,M016,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,fire+smoke17.mp4,视频数据集/fire+smoke17.mp4,190168818,3840,2160,25/1,2227,89.080,yes,M017,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,fire+smoke18.mp4,视频数据集/fire+smoke18.mp4,235411934,3840,2160,30/1,2606,86.890,yes,M018,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,fire+smoke2.mp4,视频数据集/fire+smoke2.mp4,226909469,2160,3840,25/1,2315,92.600,no,,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,fire+smoke3.mp4,视频数据集/fire+smoke3.mp4,224876208,2160,3840,25/1,2251,90.048,no,,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,fire+smoke4.mp4,视频数据集/fire+smoke4.mp4,217980648,2160,3840,25/1,2227,89.080,no,,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,fire+smoke5.mp4,视频数据集/fire+smoke5.mp4,214932983,2160,3840,25/1,2221,88.840,no,,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,fire+smoke6.mp4,视频数据集/fire+smoke6.mp4,214359369,2160,3840,25/1,2232,89.281,no,,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,fire+smoke7.mp4,视频数据集/fire+smoke7.mp4,216004777,2160,3840,25/1,2218,88.720,no,,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,fire+smoke8.mp4,视频数据集/fire+smoke8.mp4,203503125,3840,2160,25/1,2210,88.422,no,,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,fire+smoke9.mp4,视频数据集/fire+smoke9.mp4,231623685,3840,2160,25/1,2250,90.001,no,,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,fire1.mp4,视频数据集/fire1.mp4,238303473,2160,3840,25/1,2465,98.616,no,,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,fire2.mp4,视频数据集/fire2.mp4,239807048,2160,3840,25/1,2448,97.920,no,,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,fire3.mp4,视频数据集/fire3.mp4,219294421,2160,3840,25/1,2217,88.680,no,,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,fire4.mp4,视频数据集/fire4.mp4,86937679,7680,2160,25/1,2344,93.760,no,,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,fire5.mp4,视频数据集/fire5.mp4,219189752,3840,2160,25/1,2230,89.200,yes,F005,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,fire6.mp4,视频数据集/fire6.mp4,76920463,7680,2160,25/1,2135,85.404,yes,F006,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,smoke1.mp4,视频数据集/smoke1.mp4,130669910,3840,2160,25/1,2232,89.281,no,,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,smoke2.mp4,视频数据集/smoke2.mp4,30035339,7680,2160,25/1,2341,93.647,no,,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,smoke3.mp4,视频数据集/smoke3.mp4,166476855,3840,2160,25/1,2170,86.820,no,,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,smoke4.mp4,视频数据集/smoke4.mp4,80859598,3840,2160,25/1,1670,66.804,no,,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,smoke5.mp4,视频数据集/smoke5.mp4,124813613,3840,2160,25/1,2238,89.520,yes,S005,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,smoke6.mp4,视频数据集/smoke6.mp4,188075229,3840,2160,25/1,2300,92.021,yes,S006,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本1.mp4,视频数据集/负样本1.mp4,187906738,2160,3840,25/1,1892,75.680,no,,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本10.mp4,视频数据集/负样本10.mp4,203920172,3840,2160,25/1,2161,86.449,no,,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本11.mp4,视频数据集/负样本11.mp4,56092855,7680,2160,25/1,2031,81.247,no,,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本12.mp4,视频数据集/负样本12.mp4,157948761,3840,2160,25/1,2158,86.320,no,,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本13.mp4,视频数据集/负样本13.mp4,125986423,3840,2160,25/1,2246,89.840,no,,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本14.mp4,视频数据集/负样本14.mp4,214425990,3840,2160,25/1,2200,88.000,no,,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本15.mp4,视频数据集/负样本15.mp4,220964737,3840,2160,25/1,2245,89.815,no,,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本16.mp4,视频数据集/负样本16.mp4,22961425,7680,2160,25/1,2150,86.007,no,,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本17.mp4,视频数据集/负样本17.mp4,180992505,3840,2160,25/1,2186,87.447,yes,N17,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本18.mp4,视频数据集/负样本18.mp4,207998264,3840,2160,25/1,2201,88.051,yes,N18,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本19.mp4,视频数据集/负样本19.mp4,52220928,7680,2160,25/1,2178,87.122,yes,N19,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本2(1).mp4,视频数据集/负样本2(1).mp4,213946139,2160,3840,25/1,2210,88.400,no,,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本20.mp4,视频数据集/负样本20.mp4,82297366,7680,2160,25/1,2154,86.160,yes,N20,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本21.mp4,视频数据集/负样本21.mp4,85881511,7680,2160,25/1,2169,86.760,yes,N21,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本22.mp4,视频数据集/负样本22.mp4,354826765,7680,2160,25/1,13644,545.760,yes,N22,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本23.mp4,视频数据集/负样本23.mp4,194553598,3840,2160,25/1,2475,99.000,yes,N23,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本24.mp4,视频数据集/负样本24.mp4,149151923,3840,2160,25/1,2242,89.680,yes,N24,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本3(1).mp4,视频数据集/负样本3(1).mp4,214140699,2160,3840,25/1,2220,88.817,no,,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本4(1).mp4,视频数据集/负样本4(1).mp4,213471812,2160,3840,25/1,2189,87.560,no,,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本5.mp4,视频数据集/负样本5.mp4,215779526,2160,3840,25/1,2205,88.213,no,,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本6.mp4,视频数据集/负样本6.mp4,186695552,3840,2160,25/1,2185,87.400,no,,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本7.mp4,视频数据集/负样本7.mp4,104717084,3840,2160,25/1,2205,88.213,no,,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本8.mp4,视频数据集/负样本8.mp4,207767751,3840,2160,25/1,2039,81.560,no,,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本9.mp4,视频数据集/负样本9.mp4,31455707,7680,2160,25/1,2152,86.080,no,,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本x1.mp4,视频数据集/负样本x1.mp4,634001596,3840,2160,25/1,8043,321.720,yes,HN001,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本x10.mp4,视频数据集/负样本x10.mp4,683953278,3840,2160,25/1,7762,310.480,yes,HN010,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本x11.mp4,视频数据集/负样本x11.mp4,1513000671,2160,3840,25/1,15624,624.960,yes,HN011,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本x12.mp4,视频数据集/负样本x12.mp4,1522326446,2160,3840,25/1,15665,626.600,yes,HN012,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本x13.mp4,视频数据集/负样本x13.mp4,2905999475,3840,2160,25/1,30096,1203.841,yes,HN013,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本x14.mp4,视频数据集/负样本x14.mp4,506450419,2160,3840,25/1,5214,208.560,yes,HN014,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本x15.mp4,视频数据集/负样本x15.mp4,518753772,2160,3840,25/1,5350,214.000,yes,HN015,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本x2.mp4,视频数据集/负样本x2.mp4,748925338,3840,2160,25/1,14353,574.120,yes,HN002,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本x3.mp4,视频数据集/负样本x3.mp4,198612212,7680,2160,25/1,14812,592.482,yes,HN003,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本x4.mp4,视频数据集/负样本x4.mp4,489475806,3840,2160,25/1,5151,206.055,yes,HN004,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本x5.mp4,视频数据集/负样本x5.mp4,221767956,7680,2160,25/1,10632,425.280,yes,HN005,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本x6.mp4,视频数据集/负样本x6.mp4,984175592,3840,2160,25/1,10685,427.400,yes,HN006,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本x7.mp4,视频数据集/负样本x7.mp4,412841513,3840,2160,25/1,7650,306.017,yes,HN007,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本x8.mp4,视频数据集/负样本x8.mp4,1054139364,3840,2160,25/1,10864,434.560,yes,HN008,author_owned,not_redistributed
+视频数据集,video_dataset_59_and_extra,负样本x9.mp4,视频数据集/负样本x9.mp4,164337207,7680,2160,25/1,9120,364.810,yes,HN009,author_owned,not_redistributed
+expanded_video_dataset,expanded_video_dataset,ex1.mp4,expanded_video_dataset/ex1.mp4,134193724,3840,2160,25/1,1380,55.200,yes,EXTN001,author_owned,not_redistributed
+expanded_video_dataset,expanded_video_dataset,ex10.mp4,expanded_video_dataset/ex10.mp4,19972244,2160,3840,25/1,196,7.849,yes,EXTN010,author_owned,not_redistributed
+expanded_video_dataset,expanded_video_dataset,ex11.mp4,expanded_video_dataset/ex11.mp4,63135769,3840,2160,25/1,640,25.600,yes,EXTN011,author_owned,not_redistributed
+expanded_video_dataset,expanded_video_dataset,ex12.mp4,expanded_video_dataset/ex12.mp4,23955742,3840,2160,25/1,278,11.123,yes,EXTN012,author_owned,not_redistributed
+expanded_video_dataset,expanded_video_dataset,ex13.mp4,expanded_video_dataset/ex13.mp4,16719841,3840,2160,25/1,172,6.880,yes,EXTN013,author_owned,not_redistributed
+expanded_video_dataset,expanded_video_dataset,ex14.mp4,expanded_video_dataset/ex14.mp4,32874283,2160,3840,25/1,323,12.920,yes,EXTN014,author_owned,not_redistributed
+expanded_video_dataset,expanded_video_dataset,ex15.mp4,expanded_video_dataset/ex15.mp4,31412322,2160,3840,30/1,304,10.148,yes,EXTN015,author_owned,not_redistributed
+expanded_video_dataset,expanded_video_dataset,ex16.mp4,expanded_video_dataset/ex16.mp4,231526315,3840,2160,25/1,2386,95.440,yes,EXTN016,author_owned,not_redistributed
+expanded_video_dataset,expanded_video_dataset,ex17.mp4,expanded_video_dataset/ex17.mp4,744304329,3840,2160,25/1,7629,305.160,yes,EXTN017,author_owned,not_redistributed
+expanded_video_dataset,expanded_video_dataset,ex18.webm,expanded_video_dataset/ex18.webm,283277500,1280,720,30/1,,804.512,yes,EXTN018,author_owned,not_redistributed
+expanded_video_dataset,expanded_video_dataset,ex19.mp4,expanded_video_dataset/ex19.mp4,268470931,1280,720,772544000/12878629,96568,1609.907,yes,EXTN019,author_owned,not_redistributed
+expanded_video_dataset,expanded_video_dataset,ex2.mp4,expanded_video_dataset/ex2.mp4,51994652,3840,2160,25/1,560,22.408,yes,EXTN002,author_owned,not_redistributed
+expanded_video_dataset,expanded_video_dataset,ex20.mp4,expanded_video_dataset/ex20.mp4,127981448,1920,1080,41520000/1384001,12975,432.534,yes,EXTN020,author_owned,not_redistributed
+expanded_video_dataset,expanded_video_dataset,ex21.mp4,expanded_video_dataset/ex21.mp4,986531776,1920,1080,227722000/7640311,113861,3820.267,yes,EXTN021,author_owned,not_redistributed
+expanded_video_dataset,expanded_video_dataset,ex22.mp4,expanded_video_dataset/ex22.mp4,1390850841,1920,1080,361209600/12040321,112878,3762.632,yes,EXTN022,author_owned,not_redistributed
+expanded_video_dataset,expanded_video_dataset,ex23.mp4,expanded_video_dataset/ex23.mp4,612475924,1920,1080,337712000/11257063,63321,2110.701,yes,EXTN023,author_owned,not_redistributed
+expanded_video_dataset,expanded_video_dataset,ex24.mp4,expanded_video_dataset/ex24.mp4,1013596933,1920,1080,184256000/6142351,126676,4222.913,yes,EXTN024,author_owned,not_redistributed
+expanded_video_dataset,expanded_video_dataset,ex25.mp4,expanded_video_dataset/ex25.mp4,260503293,1920,1080,1654976000/55165861,103436,3447.958,yes,EXTN025,author_owned,not_redistributed
+expanded_video_dataset,expanded_video_dataset,ex26.mp4,expanded_video_dataset/ex26.mp4,628294244,1920,1080,70870400/2362347,66441,2214.720,yes,EXTN026,author_owned,not_redistributed
+expanded_video_dataset,expanded_video_dataset,ex3.mp4,expanded_video_dataset/ex3.mp4,51007184,3840,2160,25/1,567,22.686,yes,EXTN003,author_owned,not_redistributed
+expanded_video_dataset,expanded_video_dataset,ex4.mp4,expanded_video_dataset/ex4.mp4,35236186,4096,2160,25/1,344,13.760,yes,EXTN004,author_owned,not_redistributed
+expanded_video_dataset,expanded_video_dataset,ex5.mp4,expanded_video_dataset/ex5.mp4,39597784,4096,2160,25/1,390,15.600,yes,EXTN005,author_owned,not_redistributed
+expanded_video_dataset,expanded_video_dataset,ex6.mp4,expanded_video_dataset/ex6.mp4,30667742,3840,2160,25/1,315,12.609,yes,EXTN006,author_owned,not_redistributed
+expanded_video_dataset,expanded_video_dataset,ex7.mp4,expanded_video_dataset/ex7.mp4,20679088,3840,2160,25/1,200,8.000,yes,EXTN007,author_owned,not_redistributed
+expanded_video_dataset,expanded_video_dataset,ex8.mp4,expanded_video_dataset/ex8.mp4,64802958,3840,2160,25/1,647,25.880,yes,EXTN008,author_owned,not_redistributed
+expanded_video_dataset,expanded_video_dataset,ex9.mp4,expanded_video_dataset/ex9.mp4,51074397,2160,3840,25/1,497,19.880,yes,EXTN009,author_owned,not_redistributed
+expanded_video_dataset,expanded_video_dataset,清单.xlsx,expanded_video_dataset/清单.xlsx,10619,,,,,,no,,author_owned,not_redistributed
+c4_positive_holdout_videos,frozen_positive_11,positive-video-1.mp4,c4_positive_holdout_videos/positive-video-1.mp4,294769293,3840,2160,25/1,3985,159.400,yes,HOLDOUT_POS_001,author_owned,not_redistributed
+c4_positive_holdout_videos,frozen_positive_11,positive-video-10.mp4,c4_positive_holdout_videos/positive-video-10.mp4,241733339,3840,2160,25/1,3839,153.560,yes,HOLDOUT_POS_010,author_owned,not_redistributed
+c4_positive_holdout_videos,frozen_positive_11,positive-video-11.mp4,c4_positive_holdout_videos/positive-video-11.mp4,130128702,3840,2160,25/1,3839,153.560,yes,HOLDOUT_POS_011,author_owned,not_redistributed
+c4_positive_holdout_videos,frozen_positive_11,positive-video-2.mp4,c4_positive_holdout_videos/positive-video-2.mp4,248440886,3840,2160,25/1,3369,134.760,yes,HOLDOUT_POS_002,author_owned,not_redistributed
+c4_positive_holdout_videos,frozen_positive_11,positive-video-3.mp4,c4_positive_holdout_videos/positive-video-3.mp4,329728423,3840,2160,25/1,4446,177.842,yes,HOLDOUT_POS_003,author_owned,not_redistributed
+c4_positive_holdout_videos,frozen_positive_11,positive-video-4.mp4,c4_positive_holdout_videos/positive-video-4.mp4,278611702,3840,2160,25/1,3765,150.600,yes,HOLDOUT_POS_004,author_owned,not_redistributed
+c4_positive_holdout_videos,frozen_positive_11,positive-video-5.mp4,c4_positive_holdout_videos/positive-video-5.mp4,279964495,3840,2160,25/1,3787,151.488,yes,HOLDOUT_POS_005,author_owned,not_redistributed
+c4_positive_holdout_videos,frozen_positive_11,positive-video-6.mp4,c4_positive_holdout_videos/positive-video-6.mp4,292865034,3840,2160,25/1,3956,158.245,yes,HOLDOUT_POS_006,author_owned,not_redistributed
+c4_positive_holdout_videos,frozen_positive_11,positive-video-7.mp4,c4_positive_holdout_videos/positive-video-7.mp4,281887311,3840,2160,25/1,3790,151.604,yes,HOLDOUT_POS_007,author_owned,not_redistributed
+c4_positive_holdout_videos,frozen_positive_11,positive-video-8.mp4,c4_positive_holdout_videos/positive-video-8.mp4,154544560,3840,2160,25/1,2186,87.447,yes,HOLDOUT_POS_008,author_owned,not_redistributed
+c4_positive_holdout_videos,frozen_positive_11,positive-video-9.mp4,c4_positive_holdout_videos/positive-video-9.mp4,276946274,3840,2160,25/1,3839,153.560,yes,HOLDOUT_POS_009,author_owned,not_redistributed
+c4_far_holdout_videos,frozen_negative_22,hard-negative1.mp4,c4_far_holdout_videos/hard-negative1.mp4,40752399,2880,2160,25/1,603,24.120,yes,HOLDOUT_NEG_001,author_owned,not_redistributed
+c4_far_holdout_videos,frozen_negative_22,hard-negative2.mp4,c4_far_holdout_videos/hard-negative2.mp4,930511378,2880,2160,25/1,12824,512.960,yes,HOLDOUT_NEG_002,author_owned,not_redistributed
+c4_far_holdout_videos,frozen_negative_22,hard-negative3.mp4,c4_far_holdout_videos/hard-negative3.mp4,1075755507,2880,2160,25/1,14909,596.360,yes,HOLDOUT_NEG_003,author_owned,not_redistributed
+c4_far_holdout_videos,frozen_negative_22,hard-negative4.mp4,c4_far_holdout_videos/hard-negative4.mp4,551562006,2160,3840,25/1,7479,299.160,yes,HOLDOUT_NEG_004,author_owned,not_redistributed
+c4_far_holdout_videos,frozen_negative_22,negative1.mp4,c4_far_holdout_videos/negative1.mp4,1847874839,3840,2160,25/1,25190,1007.600,yes,HOLDOUT_NEG_005,author_owned,not_redistributed
+c4_far_holdout_videos,frozen_negative_22,negative10.mp4,c4_far_holdout_videos/negative10.mp4,1835580558,3840,2160,25/1,25019,1000.760,yes,HOLDOUT_NEG_006,author_owned,not_redistributed
+c4_far_holdout_videos,frozen_negative_22,negative11.mp4,c4_far_holdout_videos/negative11.mp4,1811079727,3840,2160,25/1,25088,1003.522,yes,HOLDOUT_NEG_007,author_owned,not_redistributed
+c4_far_holdout_videos,frozen_negative_22,negative12.mp4,c4_far_holdout_videos/negative12.mp4,1841863002,3840,2160,25/1,25100,1004.010,yes,HOLDOUT_NEG_008,author_owned,not_redistributed
+c4_far_holdout_videos,frozen_negative_22,negative13.mp4,c4_far_holdout_videos/negative13.mp4,5162451888,3840,2160,25/1,73457,2938.283,yes,HOLDOUT_NEG_009,author_owned,not_redistributed
+c4_far_holdout_videos,frozen_negative_22,negative14.mp4,c4_far_holdout_videos/negative14.mp4,117924884,2880,2160,25/1,1592,63.680,yes,HOLDOUT_NEG_010,author_owned,not_redistributed
+c4_far_holdout_videos,frozen_negative_22,negative15.mp4,c4_far_holdout_videos/negative15.mp4,151954129,2880,2160,25/1,2126,85.055,yes,HOLDOUT_NEG_011,author_owned,not_redistributed
+c4_far_holdout_videos,frozen_negative_22,negative16.mp4,c4_far_holdout_videos/negative16.mp4,222947403,2880,2160,25/1,3065,122.600,yes,HOLDOUT_NEG_012,author_owned,not_redistributed
+c4_far_holdout_videos,frozen_negative_22,negative17.mp4,c4_far_holdout_videos/negative17.mp4,947178358,2880,2160,25/1,13119,524.760,yes,HOLDOUT_NEG_013,author_owned,not_redistributed
+c4_far_holdout_videos,frozen_negative_22,negative18.mp4,c4_far_holdout_videos/negative18.mp4,5600027440,3840,2160,25/1,76253,3050.120,yes,HOLDOUT_NEG_014,author_owned,not_redistributed
+c4_far_holdout_videos,frozen_negative_22,negative2.mp4,c4_far_holdout_videos/negative2.mp4,1839945804,3840,2160,25/1,25095,1003.801,yes,HOLDOUT_NEG_015,author_owned,not_redistributed
+c4_far_holdout_videos,frozen_negative_22,negative3.mp4,c4_far_holdout_videos/negative3.mp4,1851792930,3840,2160,25/1,25235,1009.400,yes,HOLDOUT_NEG_016,author_owned,not_redistributed
+c4_far_holdout_videos,frozen_negative_22,negative4.mp4,c4_far_holdout_videos/negative4.mp4,1808140720,3840,2160,25/1,25105,1004.200,yes,HOLDOUT_NEG_017,author_owned,not_redistributed
+c4_far_holdout_videos,frozen_negative_22,negative5.mp4,c4_far_holdout_videos/negative5.mp4,1830632096,3840,2160,25/1,25123,1004.920,yes,HOLDOUT_NEG_018,author_owned,not_redistributed
+c4_far_holdout_videos,frozen_negative_22,negative6.mp4,c4_far_holdout_videos/negative6.mp4,1843411029,3840,2160,25/1,25147,1005.880,yes,HOLDOUT_NEG_019,author_owned,not_redistributed
+c4_far_holdout_videos,frozen_negative_22,negative7.mp4,c4_far_holdout_videos/negative7.mp4,1817242937,3840,2160,25/1,25120,1004.800,yes,HOLDOUT_NEG_020,author_owned,not_redistributed
+c4_far_holdout_videos,frozen_negative_22,negative8.mp4,c4_far_holdout_videos/negative8.mp4,1818254080,3840,2160,25/1,25100,1004.010,yes,HOLDOUT_NEG_021,author_owned,not_redistributed
+c4_far_holdout_videos,frozen_negative_22,negative9.mp4,c4_far_holdout_videos/negative9.mp4,1839305376,3840,2160,25/1,25129,1005.160,yes,HOLDOUT_NEG_022,author_owned,not_redistributed
+组合数据集,compositing_sources,fire1.mp4,组合数据集/fire1.mp4,294123841,3840,2160,25/1,3985,159.406,no,,author_owned,not_redistributed
+组合数据集,compositing_sources,fire2.mp4,组合数据集/fire2.mp4,329095013,3840,2160,25/1,4447,177.889,no,,author_owned,not_redistributed
+组合数据集,compositing_sources,fire3.mp4,组合数据集/fire3.mp4,249719033,3840,2160,25/1,3348,133.920,no,,author_owned,not_redistributed
+组合数据集,compositing_sources,背景1.mp4,组合数据集/背景1.mp4,247224306,3840,2160,25/1,3372,134.885,no,,author_owned,not_redistributed
+组合数据集,compositing_sources,背景2.mp4,组合数据集/背景2.mp4,240988222,3840,2160,25/1,3259,130.360,no,,author_owned,not_redistributed
+组合数据集,compositing_sources,背景3.mp4,组合数据集/背景3.mp4,254450252,3840,2160,25/1,3388,135.520,no,,author_owned,not_redistributed
+组合数据集,compositing_sources,背景4.mp4,组合数据集/背景4.mp4,236243049,3840,2160,25/1,3250,130.009,no,,author_owned,not_redistributed
+组合数据集,compositing_sources,背景5.mp4,组合数据集/背景5.mp4,238854223,3840,2160,25/1,3240,129.600,no,,author_owned,not_redistributed
+组合数据集,compositing_sources,背景6.mp4,组合数据集/背景6.mp4,224168843,3840,2160,25/1,3085,123.415,no,,author_owned,not_redistributed
+MmodalFire,crosssource_mmodalfire,mmodalfire (1).mp4,MmodalFire/原始数据/Video/mmodalfire (1).mp4,49189402,1920,1080,10059500/402251,20119,804.502,no,,third_party,link_only
+MmodalFire,crosssource_mmodalfire,mmodalfire (10).mp4,MmodalFire/原始数据/Video/mmodalfire (10).mp4,12163839,1920,1080,5351000/213971,5351,213.971,no,,third_party,link_only
+MmodalFire,crosssource_mmodalfire,mmodalfire (11).mp4,MmodalFire/原始数据/Video/mmodalfire (11).mp4,127781960,1920,1080,9995000/399891,59970,2399.346,no,,third_party,link_only
+MmodalFire,crosssource_mmodalfire,mmodalfire (12).mp4,MmodalFire/原始数据/Video/mmodalfire (12).mp4,2207566,1920,1080,532500/21293,1065,42.586,no,,third_party,link_only
+MmodalFire,crosssource_mmodalfire,mmodalfire (13).mp4,MmodalFire/原始数据/Video/mmodalfire (13).mp4,74006908,1920,1080,57432000/2296541,57432,2296.541,no,,third_party,link_only
+MmodalFire,crosssource_mmodalfire,mmodalfire (14).mp4,MmodalFire/原始数据/Video/mmodalfire (14).mp4,164259704,1920,1080,30967000/1238283,92901,3714.849,no,,third_party,link_only
+MmodalFire,crosssource_mmodalfire,mmodalfire (15).mp4,MmodalFire/原始数据/Video/mmodalfire (15).mp4,253090124,1920,1080,32830200/1312787,164151,6563.935,no,,third_party,link_only
+MmodalFire,crosssource_mmodalfire,mmodalfire (16).mp4,MmodalFire/原始数据/Video/mmodalfire (16).mp4,254865460,1920,1080,1944475/77754,155558,6220.320,no,,third_party,link_only
+MmodalFire,crosssource_mmodalfire,mmodalfire (17).mp4,MmodalFire/原始数据/Video/mmodalfire (17).mp4,256674439,1920,1080,87350500/3492899,174701,6985.798,no,,third_party,link_only
+MmodalFire,crosssource_mmodalfire,mmodalfire (18).mp4,MmodalFire/原始数据/Video/mmodalfire (18).mp4,256902567,1920,1080,6598040/263837,164951,6595.925,no,,third_party,link_only
+MmodalFire,crosssource_mmodalfire,mmodalfire (19).mp4,MmodalFire/原始数据/Video/mmodalfire (19).mp4,257246581,1920,1080,136351000/5452293,136351,5452.293,no,,third_party,link_only
+MmodalFire,crosssource_mmodalfire,mmodalfire (2).mp4,MmodalFire/原始数据/Video/mmodalfire (2).mp4,256831173,1920,1080,85650500/3424921,171301,6849.842,no,,third_party,link_only
+MmodalFire,crosssource_mmodalfire,mmodalfire (20).mp4,MmodalFire/原始数据/Video/mmodalfire (20).mp4,74934243,1920,1080,8520200/340699,42601,1703.495,no,,third_party,link_only
+MmodalFire,crosssource_mmodalfire,mmodalfire (21).mp4,MmodalFire/原始数据/Video/mmodalfire (21).mp4,175055609,1920,1080,94736000/3788461,94736,3788.461,no,,third_party,link_only
+MmodalFire,crosssource_mmodalfire,mmodalfire (22).mp4,MmodalFire/原始数据/Video/mmodalfire (22).mp4,256231889,1920,1080,178651000/7143749,178651,7143.749,no,,third_party,link_only
+MmodalFire,crosssource_mmodalfire,mmodalfire (23).mp4,MmodalFire/原始数据/Video/mmodalfire (23).mp4,256909429,1920,1080,20737625/829239,165901,6633.912,no,,third_party,link_only
+MmodalFire,crosssource_mmodalfire,mmodalfire (24).mp4,MmodalFire/原始数据/Video/mmodalfire (24).mp4,76747321,1920,1080,21750500/869741,43501,1739.482,no,,third_party,link_only
+MmodalFire,crosssource_mmodalfire,mmodalfire (25).mp4,MmodalFire/原始数据/Video/mmodalfire (25).mp4,73031415,1920,1080,2652875/106081,63669,2545.944,no,,third_party,link_only
+MmodalFire,crosssource_mmodalfire,mmodalfire (26).mp4,MmodalFire/原始数据/Video/mmodalfire (26).mp4,257391894,1920,1080,69575500/2782289,139151,5564.578,no,,third_party,link_only
+MmodalFire,crosssource_mmodalfire,mmodalfire (27).mp4,MmodalFire/原始数据/Video/mmodalfire (27).mp4,256791816,1920,1080,18987625/759262,151901,6074.096,no,,third_party,link_only
+MmodalFire,crosssource_mmodalfire,mmodalfire (28).mp4,MmodalFire/原始数据/Video/mmodalfire (28).mp4,220350735,1920,1080,29450250/1177693,117801,4710.772,no,,third_party,link_only
+MmodalFire,crosssource_mmodalfire,mmodalfire (3).mp4,MmodalFire/原始数据/Video/mmodalfire (3).mp4,257735675,1920,1080,62550500/2501217,125101,5002.434,no,,third_party,link_only
+MmodalFire,crosssource_mmodalfire,mmodalfire (4).mp4,MmodalFire/原始数据/Video/mmodalfire (4).mp4,257182571,1920,1080,138551000/5540263,138551,5540.263,no,,third_party,link_only
+MmodalFire,crosssource_mmodalfire,mmodalfire (5).mp4,MmodalFire/原始数据/Video/mmodalfire (5).mp4,257212134,1920,1080,69650500/2785127,139301,5570.254,no,,third_party,link_only
+MmodalFire,crosssource_mmodalfire,mmodalfire (6).mp4,MmodalFire/原始数据/Video/mmodalfire (6).mp4,96029549,1920,1080,289768/11587,72442,2896.750,no,,third_party,link_only
+MmodalFire,crosssource_mmodalfire,mmodalfire (7).mp4,MmodalFire/原始数据/Video/mmodalfire (7).mp4,232904263,1920,1080,152601000/6102281,152601,6102.281,no,,third_party,link_only
+MmodalFire,crosssource_mmodalfire,mmodalfire (8).mp4,MmodalFire/原始数据/Video/mmodalfire (8).mp4,64464379,1920,1080,17316500/692437,34633,1384.874,no,,third_party,link_only
+MmodalFire,crosssource_mmodalfire,mmodalfire (9).mp4,MmodalFire/原始数据/Video/mmodalfire (9).mp4,227859015,1920,1080,12204000/488003,109836,4392.027,no,,third_party,link_only
+mmodalfire-video,crosssource_mmodalfire_local_copy,P-NEG-H-001.mp4,mmodalfire-video/P-NEG-H/P-NEG-H-001.mp4,798055478,3840,2160,25/1,22546,901.842,no,,third_party,link_only
+mmodalfire-video,crosssource_mmodalfire_local_copy,P-NEG-H-002.mp4,mmodalfire-video/P-NEG-H/P-NEG-H-002.mp4,362311508,3840,2160,25/1,9673,386.920,no,,third_party,link_only
+mmodalfire-video,crosssource_mmodalfire_local_copy,P-NEG-R-001.mp4,mmodalfire-video/P-NEG-R/P-NEG-R-001.mp4,5519184851,3840,2160,25/1,109801,4392.040,no,,third_party,link_only
+mmodalfire-video,crosssource_mmodalfire_local_copy,P-NEG-R-002.mp4,mmodalfire-video/P-NEG-R/P-NEG-R-002.mp4,194920626,3840,2160,25/1,5350,214.019,no,,third_party,link_only
+mmodalfire-video,crosssource_mmodalfire_local_copy,P-NEG-R-003.mp4,mmodalfire-video/P-NEG-R/P-NEG-R-003.mp4,1972793242,3840,2160,25/1,55313,2212.520,no,,third_party,link_only
+mmodalfire-video,crosssource_mmodalfire_local_copy,P-NEG-R-004.mp4,mmodalfire-video/P-NEG-R/P-NEG-R-004.mp4,37877403,3840,2160,25/1,1065,42.609,no,,third_party,link_only
+mmodalfire-video,crosssource_mmodalfire_local_copy,P-NEG-R-005.mp4,mmodalfire-video/P-NEG-R/P-NEG-R-005.mp4,1520467717,3840,2160,25/1,42904,1716.160,no,,third_party,link_only
+mmodalfire-video,crosssource_mmodalfire_local_copy,P-NEG-R-006.mp4,mmodalfire-video/P-NEG-R/P-NEG-R-006.mp4,1312161085,3840,2160,25/1,36285,1451.400,no,,third_party,link_only
+mmodalfire-video,crosssource_mmodalfire_local_copy,P-NEG-R-007.mp4,mmodalfire-video/P-NEG-R/P-NEG-R-007.mp4,339226850,3840,2160,25/1,9483,379.322,no,,third_party,link_only
+mmodalfire-video,crosssource_mmodalfire_local_copy,P-NEG-R-008.mp4,mmodalfire-video/P-NEG-R/P-NEG-R-008.mp4,577109996,3840,2160,25/1,16275,651.000,no,,third_party,link_only
+mmodalfire-video,crosssource_mmodalfire_local_copy,P-NEG-R-009.mp4,mmodalfire-video/P-NEG-R/P-NEG-R-009.mp4,2550148748,3840,2160,25/1,70122,2804.884,no,,third_party,link_only
+mmodalfire-video,crosssource_mmodalfire_local_copy,P-NEG-R-010.mp4,mmodalfire-video/P-NEG-R/P-NEG-R-010.mp4,7445141841,3840,2160,25/1,147340,5893.608,no,,third_party,link_only
+mmodalfire-video,crosssource_mmodalfire_local_copy,P-NEG-R-011.mp4,mmodalfire-video/P-NEG-R/P-NEG-R-011.mp4,3770996918,3840,2160,25/1,87543,3501.720,no,,third_party,link_only
+mmodalfire-video,crosssource_mmodalfire_local_copy,P-NEG-R-012.mp4,mmodalfire-video/P-NEG-R/P-NEG-R-012.mp4,960403240,3840,2160,25/1,27084,1083.360,no,,third_party,link_only
+mmodalfire-video,crosssource_mmodalfire_local_copy,P-NEG-R-013.mp4,mmodalfire-video/P-NEG-R/P-NEG-R-013.mp4,3444198154,3840,2160,25/1,81531,3261.250,no,,third_party,link_only
+mmodalfire-video,crosssource_mmodalfire_local_copy,P-NEG-R-014.mp4,mmodalfire-video/P-NEG-R/P-NEG-R-014.mp4,6628353725,3840,2160,25/1,125061,5002.448,no,,third_party,link_only
+mmodalfire-video,crosssource_mmodalfire_local_copy,P-POS-001.mp4,mmodalfire-video/P-POS/P-POS-001.mp4,124890224,3840,2160,25/1,3516,140.644,no,,third_party,link_only
+mmodalfire-video,crosssource_mmodalfire_local_copy,P-POS-002.mp4,mmodalfire-video/P-POS/P-POS-002.mp4,121881165,3840,2160,25/1,3433,137.324,no,,third_party,link_only
+mmodalfire-video,crosssource_mmodalfire_local_copy,P-POS-003.mp4,mmodalfire-video/P-POS/P-POS-003.mp4,110691515,3840,2160,25/1,3205,128.221,no,,third_party,link_only
+mmodalfire-video,crosssource_mmodalfire_local_copy,P-POS-004.mp4,mmodalfire-video/P-POS/P-POS-004.mp4,142228085,3840,2160,25/1,3443,137.720,no,,third_party,link_only
+mmodalfire-video,crosssource_mmodalfire_local_copy,P-POS-005.mp4,mmodalfire-video/P-POS/P-POS-005.mp4,141554485,3840,2160,25/1,3993,159.720,no,,third_party,link_only
+mmodalfire-video,crosssource_mmodalfire_local_copy,P-POS-006.mp4,mmodalfire-video/P-POS/P-POS-006.mp4,131011926,3840,2160,25/1,3689,147.560,no,,third_party,link_only
+mmodalfire-video,crosssource_mmodalfire_local_copy,P-POS-007.mp4,mmodalfire-video/P-POS/P-POS-007.mp4,131564238,3840,2160,25/1,3487,139.483,no,,third_party,link_only
+mmodalfire-video,crosssource_mmodalfire_local_copy,P-POS-008.mp4,mmodalfire-video/P-POS/P-POS-008.mp4,139641299,3840,2160,25/1,3679,147.160,no,,third_party,link_only
+mmodalfire-video,crosssource_mmodalfire_local_copy,P-POS-009.mp4,mmodalfire-video/P-POS/P-POS-009.mp4,128992138,3840,2160,25/1,3613,144.522,no,,third_party,link_only
+mmodalfire-video,crosssource_mmodalfire_local_copy,P-POS-010.mp4,mmodalfire-video/P-POS/P-POS-010.mp4,130548896,3840,2160,25/1,3676,147.053,no,,third_party,link_only
+mmodalfire-video,crosssource_mmodalfire_local_copy,P-POS-011.mp4,mmodalfire-video/P-POS/P-POS-011.mp4,103522804,3840,2160,25/1,2910,116.400,no,,third_party,link_only
+mmodalfire-video,crosssource_mmodalfire_local_copy,P-POS-012.mp4,mmodalfire-video/P-POS/P-POS-012.mp4,118357340,3840,2160,25/1,3339,133.560,no,,third_party,link_only
+mmodalfire-video,crosssource_mmodalfire_local_copy,P-POS-013.mp4,mmodalfire-video/P-POS/P-POS-013.mp4,183684950,3840,2160,25/1,3725,149.003,no,,third_party,link_only
+mmodalfire-video,crosssource_mmodalfire_local_copy,P-POS-014.mp4,mmodalfire-video/P-POS/P-POS-014.mp4,209963469,3840,2160,25/1,3289,131.560,no,,third_party,link_only
+mmodalfire-video,crosssource_mmodalfire_local_copy,P-POS-015.mp4,mmodalfire-video/P-POS/P-POS-015.mp4,116292004,3840,2160,25/1,3274,130.960,no,,third_party,link_only
+mmodalfire-video,crosssource_mmodalfire_local_copy,P-POS-016.mp4,mmodalfire-video/P-POS/P-POS-016.mp4,97760512,3840,2160,25/1,2510,100.400,no,,third_party,link_only
+mmodalfire-video,crosssource_mmodalfire_local_copy,P-POS-017.mp4,mmodalfire-video/P-POS/P-POS-017.mp4,211768100,3840,2160,25/1,5151,206.055,no,,third_party,link_only
+mmodalfire-video,crosssource_mmodalfire_local_copy,P-POS-018.mp4,mmodalfire-video/P-POS/P-POS-018.mp4,246632091,3840,2160,25/1,4023,160.920,no,,third_party,link_only
+mmodalfire-video,crosssource_mmodalfire_local_copy,P-POS-019.mp4,mmodalfire-video/P-POS/P-POS-019.mp4,210531124,3840,2160,25/1,3677,147.080,no,,third_party,link_only
+mmodalfire-video,crosssource_mmodalfire_local_copy,P-POS-020.mp4,mmodalfire-video/P-POS/P-POS-020.mp4,548301214,3840,2160,25/1,17275,691.004,no,,third_party,link_only
+mmodalfire-video,crosssource_mmodalfire_local_copy,P-POS-021.mp4,mmodalfire-video/P-POS/P-POS-021.mp4,202482032,3840,2160,25/1,3573,142.920,no,,third_party,link_only
+mmodalfire-video,crosssource_mmodalfire_local_copy,P-POS-022.mp4,mmodalfire-video/P-POS/P-POS-022.mp4,183983769,3840,2160,25/1,5435,217.400,no,,third_party,link_only

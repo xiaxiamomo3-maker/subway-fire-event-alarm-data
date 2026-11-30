@@ -1,0 +1,39 @@
+﻿video,label,sampling,frames_checked,min_hamming_distance
+positive-video-1.mp4,pos,keyframes,27,11
+positive-video-10.mp4,pos,keyframes,26,10
+positive-video-11.mp4,pos,keyframes,26,14
+positive-video-2.mp4,pos,keyframes,23,12
+positive-video-3.mp4,pos,keyframes,30,8
+positive-video-4.mp4,pos,keyframes,26,17
+positive-video-5.mp4,pos,keyframes,26,15
+positive-video-6.mp4,pos,keyframes,27,14
+positive-video-7.mp4,pos,keyframes,26,12
+positive-video-8.mp4,pos,keyframes,15,10
+positive-video-9.mp4,pos,keyframes,26,6
+hard-negative1.mp4,neg,keyframes,5,15
+hard-negative2.mp4,neg,keyframes,86,7
+hard-negative3.mp4,neg,keyframes,100,9
+hard-negative4.mp4,neg,keyframes,50,14
+negative1.mp4,neg,keyframes,168,11
+negative10.mp4,neg,keyframes,167,15
+negative11.mp4,neg,keyframes,168,13
+negative12.mp4,neg,keyframes,168,14
+negative13.mp4,neg,keyframes,490,14
+negative14.mp4,neg,keyframes,11,9
+negative15.mp4,neg,keyframes,15,14
+negative16.mp4,neg,keyframes,21,6
+negative17.mp4,neg,keyframes,88,11
+negative18.mp4,neg,keyframes,509,12
+negative2.mp4,neg,keyframes,168,17
+negative3.mp4,neg,keyframes,169,13
+negative4.mp4,neg,keyframes,168,13
+negative5.mp4,neg,keyframes,168,14
+negative6.mp4,neg,keyframes,168,13
+negative7.mp4,neg,keyframes,168,13
+negative8.mp4,neg,keyframes,168,13
+negative9.mp4,neg,keyframes,168,11
+positive-video-9.mp4,pos,2 fps,307,6
+positive-video-3.mp4,pos,2 fps,356,8
+positive-video-10.mp4,pos,2 fps,307,8
+negative16.mp4,neg,2 fps,245,6
+hard-negative2.mp4,neg,2 fps,1026,6
