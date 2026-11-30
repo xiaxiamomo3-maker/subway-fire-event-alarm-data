@@ -1,0 +1,7 @@
+{"video_id": "HOLDOUT_NEG_002", "frame": 3654, "time_s": 146.16, "dominant_class": "Fire", "smoothed_risk": 0.6761392756334479, "global_smoke_active": false, "moderate_escalation_active": false}
+{"video_id": "HOLDOUT_NEG_003", "frame": 396, "time_s": 15.84, "dominant_class": "Fire", "smoothed_risk": 0.6856219781182202, "global_smoke_active": false, "moderate_escalation_active": false}
+{"video_id": "HOLDOUT_NEG_003", "frame": 4094, "time_s": 163.76, "dominant_class": "Fire", "smoothed_risk": 0.6516122196453806, "global_smoke_active": false, "moderate_escalation_active": false}
+{"video_id": "HOLDOUT_NEG_003", "frame": 10998, "time_s": 439.92, "dominant_class": "Fire", "smoothed_risk": 0.6995733427815066, "global_smoke_active": false, "moderate_escalation_active": false}
+{"video_id": "HOLDOUT_NEG_004", "frame": 428, "time_s": 17.12, "dominant_class": "Fire", "smoothed_risk": 0.7496946224057525, "global_smoke_active": false, "moderate_escalation_active": false}
+{"video_id": "HOLDOUT_NEG_011", "frame": 1119, "time_s": 44.76, "dominant_class": "Fire", "smoothed_risk": 0.6502169517604209, "global_smoke_active": false, "moderate_escalation_active": false}
+{"video_id": "HOLDOUT_NEG_013", "frame": 49, "time_s": 1.96, "dominant_class": "Fire", "smoothed_risk": 0.6621052576939961, "global_smoke_active": false, "moderate_escalation_active": false}
