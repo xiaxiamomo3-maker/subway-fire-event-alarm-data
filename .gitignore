@@ -1,0 +1,19 @@
+# Raw pixels and large archives are distributed as GitHub Release assets.
+*.mp4
+*.webm
+*.avi
+*.mkv
+*.mov
+*.jpg
+*.jpeg
+*.png
+*.zip
+*.cache
+*.lnk
+__pycache__/
+*.pyc
+.venv/
+Thumbs.db
+desktop.ini
+*.tmp
+*.log

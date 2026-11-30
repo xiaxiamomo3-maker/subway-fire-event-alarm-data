@@ -1,0 +1,24 @@
+# License for the annotation, result and manifest layer
+
+Copyright (c) 2026 the authors of the accompanying study.
+
+The original annotations, result tables and manifests in this repository
+(`annotations/`, `results/`, `traces/`, `provenance/`, `docs/`) are licensed under the
+**Creative Commons Attribution 4.0 International License (CC BY 4.0)**.
+
+Canonical license text: https://creativecommons.org/licenses/by/4.0/legalcode.en
+
+You are free to share and adapt this material for any purpose, provided that you:
+
+1. give appropriate credit to this research release and its authors;
+2. provide a link to the license;
+3. indicate whether changes were made; and
+4. preserve any source citations supplied in the files themselves.
+
+This grant covers only rights held by the contributing authors. It does **not** relicense:
+
+- third-party source videos, including MmodalFire;
+- any video, image or other pixel data, none of which is distributed here;
+- vendor components or any other rights not held by the contributing authors.
+
+See `LICENSE-THIRD-PARTY.md` for third-party notices.

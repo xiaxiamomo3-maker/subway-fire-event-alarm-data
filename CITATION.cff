@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+title: "Subway Carriage Fire Event-Level Alarm — Dataset Release"
+message: "If you use these annotations or result tables, please cite this dataset and the accompanying article."
+type: dataset
+version: 0.2.0
+
+license:
+  - CC-BY-4.0
+  - CC-BY-NC-4.0
+authors:
+  - family-names: "Shi"
+    given-names: "Jinxing"
+    affiliation: "Shanghai Institute of Disaster Prevention and Relief"
+  - family-names: "Cong"
+    given-names: "Beihua"
+    affiliation: "Shanghai Institute of Disaster Prevention and Relief"
+  - family-names: "Wang"
+    given-names: "Zongming"
+    affiliation: "Shanghai Shentong Metro Group Technical Center"
+  - family-names: "Zheng"
+    given-names: "Jinli"
+    affiliation: "Shanghai Tunnel Engineering and Rail Transit Design and Research Institute"
+references:
+  - type: software
+    title: "F2-G event-level fire and smoke alarm: reference implementation and candidate caches"
+    doi: "10.5281/zenodo.24268762"
+    notes: "Detector, decision layer and replay tooling."
+  - type: article
+    title: "An Event-Level Fire Alarm Method for Continuous Video Monitoring in Subway Carriages"
+    notes: "Manuscript prepared for submission; update this entry with the journal DOI when assigned."
+  - type: dataset
+    title: "MmodalFire: a multimodal fire dataset"
+    doi: "10.1038/s41597-026-06810-6"
+    notes: "Third-party source videos used for cross-source evaluation; not redistributed here."

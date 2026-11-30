@@ -1,0 +1,10 @@
+# Raw image and video licence
+
+The author-supplied images and videos identified in manifest/MEDIA_MANIFEST.csv under images/ and videos/ are prepared for release under Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0), as selected by the author on 2026-11-30.
+
+Attribution: Jinxing Shi, Beihua Cong, Zongming Wang, and Jinli Zheng. Dataset: Subway Carriage Fire Event-Level Alarm Dataset, prepared version 0.2.0. Cite CITATION.cff, provide the licence link, and identify modifications. The actual repository/release URL will be added when published.
+
+Licence: https://creativecommons.org/licenses/by-nc/4.0/
+Legal code: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+Use is limited to noncommercial purposes under that licence. Annotation labels, result tables and manifests retain their separate CC BY 4.0 terms in LICENSE. Third-party material is not relicensed; MmodalFire original pixels are not included.
