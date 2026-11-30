@@ -1,6 +1,6 @@
 # Subway Carriage Fire Event-Level Alarm Dataset
 
-Local release candidate prepared on 2026-11-30 for *An Event-Level Fire Alarm Method for Continuous Video Monitoring in Subway Carriages*. **Not uploaded yet.**
+Local release candidate prepared on 2026-11-30 for *An Event-Level Fire Alarm Method for Continuous Video Monitoring in Subway Carriages*. **Metadata uploaded and verified in the [private GitHub repository](https://github.com/xiaxiamomo3-maker/subway-fire-event-alarm-data); media assets are uploading to an unpublished draft Release. Public availability has not started.**
 
 本包由作者指定的图像/视频目录和既有标注结果仓库整理，准备公开图像和视频。GitHub仓库保存说明、标注、结果和校验清单；像素数据通过独立Release ZIP附件发布，不写入普通Git历史。
 
