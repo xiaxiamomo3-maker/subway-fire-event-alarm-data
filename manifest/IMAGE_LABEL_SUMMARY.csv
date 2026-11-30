@@ -1,0 +1,4 @@
+﻿split,images,labels,empty_labels,Fire_instances,Smoke_instances
+train,17202,17202,4425,10962,14554
+val,4915,4915,1275,3026,4207
+test,2458,2458,646,1499,2047
